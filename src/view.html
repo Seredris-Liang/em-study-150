@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b635e"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2040%2040%22%3E%3Crect%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%2212%22%20fill%3D%22%2307675f%22%2F%3E%3Cpath%20d%3D%22M6%2021Q10%2021%2013%2012T20%2021T27%2029T34%2021%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%222.8%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E"><title>工程电磁场 · 150 题期末自测</title>
+<style>__CSS__</style></head><body>
+<svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true"><defs>
+<symbol id="logo" viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#07675f"/><g fill="none" stroke-linecap="round"><path d="M6 21Q10 21 13 12T20 21T27 29T34 21" stroke="#fff" stroke-width="2.5"/><path d="M6 21Q10 21 13 29T20 21T27 12T34 21" stroke="#9ce2bf" stroke-width="1.65"/></g></symbol>
+<symbol id="link" viewBox="0 0 24 24"><path d="m9 15 6-6m-5-2 2-2a5 5 0 1 1 7 7l-2 2m-3 3-2 2a5 5 0 0 1-7-7l2-2"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M5 3h12l3 3v14H4V3zM8 3v6h8V3M8 20v-7h8v7"/></symbol>
+<symbol id="shuffle" viewBox="0 0 24 24"><path d="M3 6h3c5 0 7 12 12 12h3m-3-3 3 3-3 3M3 18h3c1 0 3-2 4-4m4-5c1-2 3-3 4-3h3m-3-3 3 3-3 3"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></symbol><symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+</defs></svg>
+<header><div class="bar">
+<div class="logo"><svg><use href="#logo"/></svg>工程电磁场</div>
+<nav><button data-nav="drill" class="active">随机刷题</button><button data-nav="review">错题本 <span id="badN">0</span></button><button data-nav="notes">复习提纲</button></nav>
+<div class="actions"><a id="offline" download="工程电磁场150题离线自测.html" href="em-offline.html"><svg class="icon"><use href="#save"/></svg>保存离线版</a><button id="share"><svg class="icon"><use href="#link"/></svg>分享链接</button></div>
+</div></header>
+<div id="warning" hidden></div>
+<main>
+<div id="drill">
+<div class="layout">
+<section class="central">
+<div class="intro"><div><p class="minor" id="eyebrow">期末自测</p><h1 id="title">随机刷题</h1></div><label class="switch"><input type="checkbox" id="auto" checked><i></i>自动下一题</label></div>
+<div id="mobileprogress"></div>
+<div id="question"></div>
+<p class="storage" id="storage">每轮随机出题，答完 150 题后自动重排。进度仅保存在当前浏览器。</p>
+<div class="cache" id="cache" role="status" hidden></div>
+</section>
+<aside><div class="progress" id="progress"></div>
+<div class="panel">
+<div class="between"><h2>优先题型</h2><button id="mix" class="text">全部混合</button></div>
+<div id="kinds"></div>
+<p class="sideinfo">点选题型可优先练习，完成后自动接着练其他题型。</p>
+</div>
+<div id="previous"></div>
+<button id="restart" class="text muted">重新开始本轮</button>
+</aside>
+</div></div>
+<div id="review" hidden></div><div id="notes" hidden></div>
+</main>
+<dialog id="sharebox"><h2>分享题库</h2><p>复制下面的网址。收到链接的人将使用自己的答题进度。</p><input readonly id="address"><form method="dialog"><button class="primary">关闭</button></form></dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>请使用开启 JavaScript 的浏览器打开本页。</noscript>
+<script>__KATEX__</script>
+<script>const BANK=__BANK__,CHAPTERS=__NOTES__,STANDALONE=__OFFLINE__;</script>
+<script>__CLIENT__</script></body></html>

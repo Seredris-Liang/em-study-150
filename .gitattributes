@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.pdf binary
+dist/*.html linguist-generated=true
+dist/sw.js linguist-generated=true

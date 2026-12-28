@@ -1,0 +1,18 @@
+{
+  "name": "em-study-150",
+  "version": "1.0.0",
+  "private": true,
+  "description": "工程电磁场离线自测与简答复习",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "test": "npm run build && node test/offline.cjs",
+    "guide": "node scripts/guide.cjs"
+  },
+  "devDependencies": {
+    "katex": "0.19.4",
+    "playwright-core": "1.66.1"
+  }
+}
