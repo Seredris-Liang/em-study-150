@@ -2,6 +2,8 @@
 
 一套能离线使用的中文练习网页。题库含 60 道单选、60 道填空和 30 道问答，另有 8 个复习专题与两份简答题材料。题目用于自测，实际考试范围以课程通知为准。
 
+[**在线刷题**](https://seredris-liang.github.io/em-study-150/) · [考场简答](https://seredris-liang.github.io/em-study-150/answers.html) · [背诵提纲](https://seredris-liang.github.io/em-study-150/review.html)
+
 ## 打开网页
 
 下载并解压仓库，用浏览器打开 `dist/index.html`。在「复习提纲」中可以打开 PDF 和两份简答页。GitHub 的文件预览只展示源码。
